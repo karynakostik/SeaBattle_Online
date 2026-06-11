@@ -1,0 +1,12 @@
+# Секретні ключі
+.env
+
+# Папки віртуального оточення та кеш
+venv/
+__pycache__/
+.idea/
+
+# Папки збірки PyInstaller
+build/
+dist/
+*.spec
